@@ -4,12 +4,84 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dr. Rini Ghosh Pal | Gynaecologist &amp; Obstetrician in Kolkata</title>
-  <meta name="description" content="Dr. Rini Ghosh Pal (MBBS, Dip. G &amp; O, PGDMCH, Reg. No. 54530) — Leading Gynaecologist &amp; Obstetrician in Kolkata offering prenatal care, high-risk pregnancy management, PCOS treatment, and women's healthcare across 3 chambers." />
+  <meta name="description" content="Dr. Rini Ghosh Pal (MBBS, Dip. G &amp; O, PGDMCH, Reg. No. 54530) — Gynaecologist &amp; Obstetrician in Kolkata offering prenatal care, high-risk pregnancy management, PCOS treatment, and minimally invasive surgery across 3 chambers." />
 
+  <!-- Favicon & Social Sharing (Open Graph) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://doctor1-nine.vercel.app/" />
+  <meta property="og:title" content="Dr. Rini Ghosh Pal | Gynaecologist &amp; Obstetrician in Kolkata" />
+  <meta property="og:description" content="Consult Dr. Rini Ghosh Pal (MBBS, Dip. G &amp; O, PGDMCH) at MG Road, Moulali, or Elliot Road chambers in Kolkata. Call or WhatsApp +91 98041 83943 (Mon–Sat, 9 AM – 4 PM)." />
+  <meta property="og:image" content="https://doctor1-nine.vercel.app/assets/doctor-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dr. Rini Ghosh Pal | Gynaecologist &amp; Obstetrician in Kolkata" />
+  <meta name="twitter:description" content="Compassionate women's healthcare in Kolkata from adolescence to menopause. 3 convenient chambers." />
+  <meta name="twitter:image" content="https://doctor1-nine.vercel.app/assets/doctor-portrait.jpg" />
+
+  <!-- Fonts & Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Local SEO: Physician & Chambers Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Dr. Rini Ghosh Pal",
+    "alternateName": "Dr. R. G. Pal",
+    "medicalSpecialty": ["Gynecology", "Obstetrics"],
+    "description": "Leading Gynaecologist & Obstetrician in Kolkata (MBBS, Dip. G & O, PGDMCH, Reg. No. 54530) providing prenatal care, high-risk pregnancy management, PCOS treatment, and minimally invasive surgery.",
+    "telephone": "+91-98041-83943",
+    "email": "rinighoshpal2015@gmail.com",
+    "areaServed": {
+      "@type": "City",
+      "name": "Kolkata"
+    },
+    "workLocation": [
+      {
+        "@type": "MedicalClinic",
+        "name": "Aroma Medicos",
+        "telephone": "+91-99032-91621",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "119/A, Mahatma Gandhi Road, Near Central Avenue",
+          "addressLocality": "Kolkata",
+          "addressRegion": "WB",
+          "postalCode": "700007",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "MedicalClinic",
+        "name": "Horizon Life Line Pvt. Ltd.",
+        "telephone": "+91-33-4601-8600",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "P-34, CIT Road, Near Moulali Philips Bus Stop",
+          "addressLocality": "Kolkata",
+          "addressRegion": "WB",
+          "postalCode": "700014",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "MedicalClinic",
+        "name": "Optimed Diagnostic Polyclinic",
+        "telephone": "+91-98747-29961",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "90, Elliot Road, opposite Ghalib Bar, near Park Street, Taltala",
+          "addressLocality": "Kolkata",
+          "addressRegion": "WB",
+          "postalCode": "700016",
+          "addressCountry": "IN"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Top Announcement Bar -->
@@ -17,7 +89,7 @@
     <div class="container top-bar-inner">
       <p>
         <span class="pulse-dot" aria-hidden="true"></span>
-        Central Chamber Booking: <a href="tel:+919804183943"><strong>+91 98041 83943</strong></a> &middot; Mon–Sat, 9:00 AM – 4:00 PM
+        Central Chamber Booking: <a href="tel:+919804183943" data-track="top_bar_call"><strong>+91 98041 83943</strong></a> &middot; Mon–Sat, 9:00 AM – 4:00 PM
       </p>
       <p class="top-bar-note">Missed calls are always reverted back</p>
     </div>
@@ -40,11 +112,16 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
-        <a href="#about">About</a>
-        <a href="#treatments">Treatments</a>
-        <a href="#chambers">Chambers</a>
-        <a href="#contact">Contact</a>
-        <button type="button" class="btn btn-primary btn-sm nav-cta" data-open-booking>Book Appointment</button>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#treatments" data-i18n="nav_treatments">Treatments</a>
+        <a href="#chambers" data-i18n="nav_chambers">Chambers</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="bn">বাংলা</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm nav-cta" data-open-booking data-track="nav_book" data-i18n="nav_book">Book Appointment</button>
       </nav>
 
       <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinks">
@@ -66,25 +143,31 @@
             <span class="pill-badge pill-sage">Kolkata &middot; 3 Chambers</span>
           </div>
 
-          <h1>Compassionate Women’s Healthcare Across Every Stage of Life</h1>
+          <h1 data-i18n="hero_title">Compassionate Women’s Healthcare Across Every Stage of Life</h1>
 
           <p class="hero-credentials">
             <strong>Dr. Rini Ghosh Pal</strong> (Dr. R. G. Pal) &mdash; <span>MBBS, Dip. G &amp; O, PGDMCH</span>
           </p>
 
-          <p class="hero-lead">
+          <p class="hero-lead" data-i18n="hero_lead">
             Providing diagnostic, therapeutic, and preventive gynaecological and obstetric care in Kolkata — from adolescent wellness and prenatal care to high-risk pregnancy management, minimally invasive surgery, and menopausal health.
           </p>
 
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary btn-lg" data-open-booking>
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking data-track="hero_book">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <rect x="3" y="4" width="18" height="18" rx="2"/>
                 <path d="M16 2v4M8 2v4M3 10h18"/>
               </svg>
-              Book Chamber Visit
+              <span data-i18n="hero_book">Book Chamber Visit</span>
             </button>
-            <a href="tel:+919804183943" class="btn btn-outline btn-lg">
+            <a href="https://wa.me/919804183943?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Rini%20Ghosh%20Pal." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" data-track="hero_whatsapp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span data-i18n="hero_whatsapp">WhatsApp Booking</span>
+            </a>
+            <a href="tel:+919804183943" class="btn btn-outline btn-lg" data-track="hero_call">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
               </svg>
@@ -108,8 +191,8 @@
           <div class="portrait-frame">
             <div class="portrait-backdrop" aria-hidden="true"></div>
             <img
-              src="assets/dr_rini_ghosh_pal.png"
-              alt="Dr. Rini Ghosh Pal, Consulting Gynaecologist and Obstetrician in Kolkata"
+              src="assets/doctor-portrait.jpg"
+              alt="Dr. Rini Ghosh Pal, Consulting Gynaecologist and Obstetrician in Kolkata (Demo Portrait)"
               class="portrait-img"
             />
             <div class="floating-card floating-card-top">
@@ -164,10 +247,10 @@
           <span class="section-eyebrow">About the Doctor</span>
           <h2>Dedicated, Compassionate Care for Women in Kolkata</h2>
           <p>
-            Dr. Rini Ghosh Pal is a leading Gynaecologist &amp; Obstetrician in Kolkata, known for being kind, patient, knowledgeable, compassionate, and supportive. She provides diagnostic, therapeutic, and preventive gynaecological healthcare services to patients ranging from teenagers to women going through perimenopause and menopause.
+            Dr. Rini Ghosh Pal is a leading Gynaecologist &amp; Obstetrician in Kolkata, known by patients for being kind, patient, knowledgeable, compassionate, and supportive. She provides diagnostic, therapeutic, and preventive gynaecological healthcare to patients ranging from teenagers to women navigating perimenopause and menopause.
           </p>
           <p>
-            Her practice encompasses the full spectrum of women’s health — including routine and complex gynaecological care, prenatal care, high-risk pregnancy management, minimally invasive surgery, major surgery, and menopausal health care.
+            Her practice spans routine and complex gynaecological care, prenatal care, high-risk pregnancy management, minimally invasive surgery, major surgery, and menopausal health — ensuring continuity of care across every life stage.
           </p>
           <div class="about-cta-row">
             <a href="#chambers" class="btn btn-primary">View Chamber Timings</a>
@@ -184,7 +267,7 @@
             </div>
             <div>
               <h3>Prenatal &amp; High-Risk Obstetrics</h3>
-              <p>Comprehensive maternity care covering routine prenatal checkups, normal and cesarean deliveries, and specialist management for high-risk pregnancies.</p>
+              <p>Structured antenatal checkups, normal and cesarean deliveries, and specialist monitoring for high-risk pregnancies to safeguard mother and baby.</p>
             </div>
           </article>
 
@@ -197,7 +280,7 @@
             </div>
             <div>
               <h3>Gynaecological &amp; Surgical Care</h3>
-              <p>Evidence-based diagnosis and treatment for uterine fibroids, ovarian cysts, menstrual disorders, and minimally invasive or major gynaecological surgery.</p>
+              <p>Focused diagnosis and treatment for uterine fibroids, ovarian cysts, menstrual disorders, and minimally invasive or major gynaecological surgery.</p>
             </div>
           </article>
 
@@ -209,14 +292,14 @@
             </div>
             <div>
               <h3>Fertility, PCOS &amp; Menopause</h3>
-              <p>Supportive care for PCOD/PCOS, infertility solutions, recurrent miscarriage evaluation, pregnancy counselling, and perimenopausal transitions.</p>
+              <p>Evidence-based support for PCOD/PCOS, infertility evaluation, recurrent miscarriage workups, pregnancy counselling, and menopausal transitions.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Treatments Section -->
+    <!-- Treatments Section (Patient-Focused Clinical Copy) -->
     <section class="section treatments-section" id="treatments">
       <div class="container">
         <div class="section-header">
@@ -225,15 +308,15 @@
             <h2>A Complete Gynaecological Solution</h2>
           </div>
           <p class="section-subtitle">
-            Filter by area of care to explore the diagnostic, medical, and surgical treatments provided by Dr. Rini Ghosh Pal.
+            Filter by area of care to see how Dr. Rini Ghosh Pal evaluates, treats, and supports patients across every condition.
           </p>
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter Treatments">
-          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Treatments (12)</button>
-          <button type="button" class="filter-btn" data-filter="pregnancy" role="tab" aria-selected="false">Pregnancy &amp; Delivery</button>
-          <button type="button" class="filter-btn" data-filter="gynae" role="tab" aria-selected="false">Gynaecological Care</button>
-          <button type="button" class="filter-btn" data-filter="hormonal" role="tab" aria-selected="false">Fertility &amp; Hormonal</button>
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-track="filter_all">All Treatments (12)</button>
+          <button type="button" class="filter-btn" data-filter="pregnancy" role="tab" aria-selected="false" data-track="filter_pregnancy">Pregnancy &amp; Delivery</button>
+          <button type="button" class="filter-btn" data-filter="gynae" role="tab" aria-selected="false" data-track="filter_gynae">Gynaecological Care</button>
+          <button type="button" class="filter-btn" data-filter="hormonal" role="tab" aria-selected="false" data-track="filter_hormonal">Fertility &amp; Hormonal</button>
         </div>
 
         <div class="treatments-grid" id="treatmentsGrid">
@@ -243,8 +326,8 @@
               <span class="treatment-num">01</span>
               <span class="treatment-tag">Pregnancy &amp; Delivery</span>
             </div>
-            <h3>High Risk Pregnancy</h3>
-            <p>A pregnancy is considered high-risk when there are potential complications that could affect the mother, the baby, or both. High-risk pregnancies require management by a specialist to help ensure the best outcome for the mother and baby.</p>
+            <h3>High Risk Pregnancy Care</h3>
+            <p>Dedicated specialist monitoring for pregnancies complicated by hypertension, gestational diabetes, thyroid disorders, or prior pregnancy history — with tailored checkup schedules to protect both mother and baby.</p>
           </article>
 
           <!-- 2 -->
@@ -254,7 +337,7 @@
               <span class="treatment-tag">Fertility &amp; Hormonal</span>
             </div>
             <h3>Infertility Solutions</h3>
-            <p>In vitro fertilisation is a process of fertilisation where an egg is combined with sperm in vitro. The process involves monitoring and stimulating a woman's ovulatory process, removing an ovum or ova from her ovaries and letting sperm fertilise them in a culture medium in a laboratory.</p>
+            <p>Step-by-step fertility assessment for couples, including ovulation tracking, hormonal workups, follicular monitoring, and guided referral or coordination for assisted reproductive procedures such as IVF when needed.</p>
           </article>
 
           <!-- 3 -->
@@ -263,8 +346,8 @@
               <span class="treatment-num">03</span>
               <span class="treatment-tag">Gynaecological Care</span>
             </div>
-            <h3>Ovarian Cyst</h3>
-            <p>An ovarian cyst is a fluid-filled sac that develops on an ovary. They are very common and do not usually cause any symptoms. Most ovarian cysts occur naturally and go away in a few months without needing any treatment, though careful monitoring ensures timely care when required.</p>
+            <h3>Ovarian Cyst Management</h3>
+            <p>Ultrasound-guided evaluation to distinguish harmless functional cysts that resolve naturally from persistent cysts requiring medical therapy or minimally invasive surgical removal.</p>
           </article>
 
           <!-- 4 -->
@@ -273,8 +356,8 @@
               <span class="treatment-num">04</span>
               <span class="treatment-tag">Gynaecological Care</span>
             </div>
-            <h3>Uterine Fibroid</h3>
-            <p>Uterine fibroids, also called leiomyomas or myomas, are growths that appear in the uterus made of uterine muscle. They are noncancerous and extremely common — 75% to 80% of people with a uterus will be diagnosed with fibroids at some point in their lives.</p>
+            <h3>Uterine Fibroid Treatment</h3>
+            <p>Individualised management for noncancerous uterine fibroids causing heavy bleeding, pelvic pressure, or fertility concerns — ranging from symptom-control medication to surgical options.</p>
           </article>
 
           <!-- 5 -->
@@ -283,8 +366,8 @@
               <span class="treatment-num">05</span>
               <span class="treatment-tag">Pregnancy &amp; Delivery</span>
             </div>
-            <h3>Abortion &amp; Miscarriage Care</h3>
-            <p>Medical care for the termination of a pregnancy by removal or expulsion of an embryo or fetus, as well as supportive management for miscarriage (spontaneous abortion), which occurs in approximately 30% to 40% of all pregnancies.</p>
+            <h3>Safe MTP &amp; Miscarriage Care</h3>
+            <p>Confidential, medically supervised care for pregnancy termination (MTP) and compassionate post-miscarriage management to ensure complete recovery and future reproductive health.</p>
           </article>
 
           <!-- 6 -->
@@ -293,8 +376,8 @@
               <span class="treatment-num">06</span>
               <span class="treatment-tag">Pregnancy &amp; Delivery</span>
             </div>
-            <h3>Normal Delivery</h3>
-            <p>In a vaginal birth, your baby is born through the birth canal. It is the most preferred and most common way to deliver a baby because it carries the lowest risk in most cases. A vaginal delivery occurs most often between weeks 37 and 42 of pregnancy.</p>
+            <h3>Normal Vaginal Delivery</h3>
+            <p>Supportive antenatal preparation and labour guidance aimed at safe vaginal birth (typically between 37 and 42 weeks) whenever medically appropriate for mother and baby.</p>
           </article>
 
           <!-- 7 -->
@@ -304,7 +387,7 @@
               <span class="treatment-tag">Pregnancy &amp; Delivery</span>
             </div>
             <h3>Cesarean Delivery</h3>
-            <p>Cesarean section (C-section) or Cesarean birth is the surgical delivery of a baby through an incision made in the mother's abdomen and uterus. Healthcare providers recommend it when it is safer for the mother, the baby, or both.</p>
+            <p>Safe, planned or emergency surgical C-section delivery performed when clinical indicators show it is the safest route for the mother, the baby, or both.</p>
           </article>
 
           <!-- 8 -->
@@ -313,8 +396,8 @@
               <span class="treatment-num">08</span>
               <span class="treatment-tag">Fertility &amp; Hormonal</span>
             </div>
-            <h3>Menopausal Problems</h3>
-            <p>Menopause marks 12 months after a woman's last period. The years leading up to it — perimenopause, most often beginning between ages 45 and 55 — can bring cycle changes, hot flashes, and other symptoms managed with tailored care.</p>
+            <h3>Menopausal Health Care</h3>
+            <p>Practical relief and preventive screening for perimenopause and menopause (typically ages 45–55), addressing irregular cycles, hot flashes, sleep changes, and bone/hormonal health.</p>
           </article>
 
           <!-- 9 -->
@@ -324,7 +407,7 @@
               <span class="treatment-tag">Gynaecological Care</span>
             </div>
             <h3>Menstrual Disorders</h3>
-            <p>Comprehensive care for dysmenorrhea (painful cramps during menstruation), premenstrual syndrome (physical and psychological symptoms prior to menstruation), and menorrhagia (heavy or prolonged menstrual bleeding).</p>
+            <p>Targeted diagnosis and relief for painful periods (dysmenorrhea), severe PMS, and heavy or prolonged bleeding (menorrhagia) across adolescents and adult women.</p>
           </article>
 
           <!-- 10 -->
@@ -333,8 +416,8 @@
               <span class="treatment-num">10</span>
               <span class="treatment-tag">Pregnancy &amp; Delivery</span>
             </div>
-            <h3>Recurrent Miscarriage</h3>
-            <p>Recurrent pregnancy loss is defined as having two or more miscarriages. After two miscarriages, a thorough physical exam and targeted testing are recommended to identify underlying factors and guide future care.</p>
+            <h3>Recurrent Miscarriage Workup</h3>
+            <p>Thorough physical examination, chromosomal/hormonal testing, and empathetic follow-up care for women who have experienced two or more pregnancy losses.</p>
           </article>
 
           <!-- 11 -->
@@ -344,7 +427,7 @@
               <span class="treatment-tag">Fertility &amp; Hormonal</span>
             </div>
             <h3>PCOD / PCOS Treatment</h3>
-            <p>Targeted ovulation and hormonal management for women with PCOS — including medicines such as clomifene to encourage monthly ovulation, or metformin when appropriate for metabolic and ovulatory support.</p>
+            <p>Structured cycle regulation, metabolic care, and ovulation induction (using evidence-based protocols such as clomifene or metformin when indicated) for women managing PCOS or trying to conceive.</p>
           </article>
 
           <!-- 12 -->
@@ -354,8 +437,57 @@
               <span class="treatment-tag">Pregnancy &amp; Delivery</span>
             </div>
             <h3>Pregnancy Counselling</h3>
-            <p>Dedicated single-session counselling that acknowledges the urgency of your situation and supports you through a difficult period — focusing on unplanned pregnancy and helping you make decisions that are right for you.</p>
+            <p>Unbiased, private counselling sessions for women facing unplanned pregnancies or difficult clinical decisions — helping you understand your options clearly and safely.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credibility & Patient Care Standards -->
+    <section class="section credibility-section" aria-label="Why Patients Trust Dr. Pal">
+      <div class="container">
+        <div class="credibility-box">
+          <div class="credibility-left">
+            <span class="section-eyebrow">Patient Care &amp; Trust</span>
+            <h2>Why Patients Across Kolkata Consult Dr. Rini Ghosh Pal</h2>
+            <p>
+              Choosing a gynaecologist or obstetrician requires trust, clear communication, and reliable access. Dr. Pal’s practice combines registered clinical expertise with responsive chamber support across Central Kolkata.
+            </p>
+            <div class="credibility-actions">
+              <a
+                href="https://www.google.com/search?q=Dr+Rini+Ghosh+Pal+Kolkata+reviews"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+                data-track="google_reviews_link"
+              >
+                Read Google Reviews &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="credibility-cards">
+            <div class="cred-item">
+              <strong>Registered Specialist</strong>
+              <p>West Bengal Medical Council Reg. No. <strong>54530</strong> with MBBS, Dip. G &amp; O, and PGDMCH qualifications.</p>
+            </div>
+            <div class="cred-item">
+              <strong>All-Age Women’s Care</strong>
+              <p>Continuity of care from adolescent menstrual health through pregnancy, surgical care, and menopause.</p>
+            </div>
+            <div class="cred-item">
+              <strong>Responsive Booking Desk</strong>
+              <p>Dedicated phone line (+91 98041 83943) Mon–Sat, 9 AM – 4 PM, with a guaranteed callback on missed calls.</p>
+            </div>
+            <div class="cred-item">
+              <strong>3 Accessible Locations</strong>
+              <p>Chambers near Central Metro (MG Road), Moulali Crossing (CIT Road), and Park Street (Elliot Road).</p>
+            </div>
+            <div class="cred-item cred-wide">
+              <strong>OPD Fee &amp; Hospital Attachments</strong>
+              <p>Consultation fees and empanelled hospital/nursing home details for deliveries &amp; surgeries are confirmed directly via <a href="tel:+919804183943" class="inline-link">+91 98041 83943</a> during booking.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -365,11 +497,11 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-eyebrow">Visit in Kolkata</span>
-            <h2>Doctor’s Chambers &amp; Consultation Schedule</h2>
+            <span class="section-eyebrow" data-i18n="chambers_eyebrow">Visit in Kolkata</span>
+            <h2 data-i18n="chambers_title">Doctor’s Chambers &amp; Consultation Schedule</h2>
           </div>
           <p class="section-subtitle">
-            For central chamber bookings, call <a href="tel:+919804183943" class="inline-link">+91 98041 83943</a> (Mon–Sat, 9:00 AM – 4:00 PM) or contact each chamber directly during its booking window.
+            For central chamber bookings, call or WhatsApp <a href="tel:+919804183943" class="inline-link" data-track="chamber_intro_call">+91 98041 83943</a> (Mon–Sat, 9:00 AM – 4:00 PM) or contact each chamber directly during its booking window.
           </p>
         </div>
 
@@ -387,7 +519,10 @@
             <div class="chamber-body">
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <p>119/A, Mahatma Gandhi Road, Near Central Avenue, Kolkata - 700007</p>
+                <div>
+                  <p>119/A, Mahatma Gandhi Road, Near Central Avenue, Kolkata - 700007</p>
+                  <span class="landmark-chip">Landmark: Near Central Metro Station</span>
+                </div>
               </div>
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
@@ -400,9 +535,9 @@
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 <div class="phone-list">
-                  <a href="tel:09903291621">+91 99032 91621</a>
-                  <a href="tel:09903553953">+91 99035 53953</a>
-                  <a href="tel:03322413309">033-2241-3309</a>
+                  <a href="tel:09903291621" data-track="chamber1_call">+91 99032 91621</a>
+                  <a href="tel:09903553953" data-track="chamber1_call">+91 99035 53953</a>
+                  <a href="tel:03322413309" data-track="chamber1_call">033-2241-3309</a>
                 </div>
               </div>
             </div>
@@ -413,8 +548,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-outline btn-sm"
+                data-track="chamber1_map"
               >Get Directions</a>
-              <button type="button" class="btn btn-primary btn-sm" data-open-booking data-chamber="Aroma Medicos (MG Road)">Book Here</button>
+              <button type="button" class="btn btn-primary btn-sm" data-open-booking data-chamber="Aroma Medicos (MG Road)" data-track="chamber1_book">Book Here</button>
             </div>
           </article>
 
@@ -431,7 +567,10 @@
             <div class="chamber-body">
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <p>P-34, CIT Road, Near Moulali Philips Bus Stop, Kolkata - 700014, West Bengal</p>
+                <div>
+                  <p>P-34, CIT Road, Near Moulali Philips Bus Stop, Kolkata - 700014, West Bengal</p>
+                  <span class="landmark-chip">Landmark: Near Moulali Crossing / Sealdah</span>
+                </div>
               </div>
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
@@ -444,14 +583,14 @@
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 <div class="phone-list">
-                  <a href="tel:03346018600">033-4601-8600</a>
-                  <a href="tel:03346018601">033-4601-8601</a>
-                  <a href="tel:03340627240">033-4062-7240</a>
+                  <a href="tel:03346018600" data-track="chamber2_call">033-4601-8600</a>
+                  <a href="tel:03346018601" data-track="chamber2_call">033-4601-8601</a>
+                  <a href="tel:03340627240" data-track="chamber2_call">033-4062-7240</a>
                 </div>
               </div>
               <div class="emergency-box">
                 <span>Utmost Emergency:</span>
-                <a href="tel:+916290844209">+91 62908 44209</a>
+                <a href="tel:+916290844209" data-track="emergency_call">+91 62908 44209</a>
               </div>
             </div>
 
@@ -461,8 +600,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-outline btn-sm"
+                data-track="chamber2_map"
               >Get Directions</a>
-              <button type="button" class="btn btn-primary btn-sm" data-open-booking data-chamber="Horizon Life Line Pvt. Ltd. (Moulali)">Book Here</button>
+              <button type="button" class="btn btn-primary btn-sm" data-open-booking data-chamber="Horizon Life Line Pvt. Ltd. (Moulali)" data-track="chamber2_book">Book Here</button>
             </div>
           </article>
 
@@ -479,7 +619,10 @@
             <div class="chamber-body">
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <p>90, Elliot Road, opposite Ghalib Bar, near Park Street, Taltala, Kolkata - 700016, West Bengal</p>
+                <div>
+                  <p>90, Elliot Road, opposite Ghalib Bar, near Park Street, Taltala, Kolkata - 700016, West Bengal</p>
+                  <span class="landmark-chip">Landmark: Near Park Street Metro</span>
+                </div>
               </div>
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
@@ -492,7 +635,7 @@
               <div class="chamber-row">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 <div class="phone-list">
-                  <a href="tel:+919874729961">+91 98747 29961</a>
+                  <a href="tel:+919874729961" data-track="chamber3_call">+91 98747 29961</a>
                 </div>
               </div>
             </div>
@@ -503,10 +646,56 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-outline btn-sm"
+                data-track="chamber3_map"
               >Get Directions</a>
-              <button type="button" class="btn btn-primary btn-sm" data-open-booking data-chamber="Optimed Diagnostic Polyclinic (Elliot Road)">Book Here</button>
+              <button type="button" class="btn btn-primary btn-sm" data-open-booking data-chamber="Optimed Diagnostic Polyclinic (Elliot Road)" data-track="chamber3_book">Book Here</button>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="faq_eyebrow">Patient Guide</span>
+            <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+          </div>
+          <p class="section-subtitle">
+            Quick answers on booking appointments, chamber days, and what to carry for your visit.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How do I book an appointment with Dr. Rini Ghosh Pal?</summary>
+            <p>
+              Call or WhatsApp the central booking number <a href="tel:+919804183943" class="inline-link">+91 98041 83943</a> between <strong>9:00 AM and 4:00 PM (Monday to Saturday)</strong>. If your call is missed, our team will call you back. You can also call the individual chamber reception numbers during their morning booking windows.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which chamber should I choose for my preferred day?</summary>
+            <p>
+              <strong>Aroma Medicos (MG Road)</strong> is open Monday to Friday (booking 10 AM – 12 PM). <strong>Horizon Life Line (Moulali)</strong> is on Monday, Wednesday, and Friday (booking 9 AM – 11 AM). <strong>Optimed Diagnostic Polyclinic (Elliot Road)</strong> is on Saturday (booking 9 AM – 11 AM).
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What documents or reports should I bring to my first visit?</summary>
+            <p>
+              Please carry your previous prescriptions, recent ultrasound/USG or blood reports, and a list of current medications. For prenatal visits, bring any prior antenatal records and scan reports.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What should I do in case of an urgent obstetric or gynaecological emergency?</summary>
+            <p>
+              For utmost emergencies, please contact the Horizon Life Line emergency number at <a href="tel:+916290844209" class="inline-link">+91 62908 44209</a> or visit the nearest hospital emergency department immediately.
+            </p>
+          </details>
         </div>
       </div>
     </section>
@@ -519,14 +708,18 @@
             <span class="section-eyebrow light">Direct Booking &amp; Enquiries</span>
             <h2>Schedule Your Consultation with Dr. Rini Ghosh Pal</h2>
             <p>
-              Call our central chamber booking line between <strong>9:00 AM and 4:00 PM (Monday to Saturday)</strong>. In case your call is missed, we will call you back — don’t worry.
+              Call or WhatsApp our central chamber booking line between <strong>9:00 AM and 4:00 PM (Monday to Saturday)</strong>. In case your call is missed, we will call you back — don’t worry.
             </p>
             <div class="contact-channels">
-              <a href="tel:+919804183943" class="channel-card">
+              <a href="tel:+919804183943" class="channel-card" data-track="contact_call">
                 <span class="channel-label">Central Booking Number</span>
                 <strong>+91 98041 83943</strong>
               </a>
-              <a href="mailto:rinighoshpal2015@gmail.com" class="channel-card">
+              <a href="https://wa.me/919804183943?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Rini%20Ghosh%20Pal." target="_blank" rel="noopener noreferrer" class="channel-card" data-track="contact_whatsapp">
+                <span class="channel-label">WhatsApp Desk</span>
+                <strong>Message +91 98041 83943</strong>
+              </a>
+              <a href="mailto:rinighoshpal2015@gmail.com" class="channel-card channel-wide" data-track="contact_email">
                 <span class="channel-label">Email Address</span>
                 <strong>rinighoshpal2015@gmail.com</strong>
               </a>
@@ -534,7 +727,7 @@
           </div>
 
           <form class="quick-form" id="quickBookingForm">
-            <h3>Request a Callback</h3>
+            <h3>Book via WhatsApp or Email</h3>
             <div class="form-group">
               <label for="patientName">Patient Name</label>
               <input type="text" id="patientName" name="patientName" placeholder="e.g., Ananya Chatterjee" required />
@@ -557,7 +750,10 @@
               <label for="visitReason">Reason for Visit (Optional)</label>
               <input type="text" id="visitReason" name="visitReason" placeholder="e.g., Prenatal checkup, PCOS consultation" />
             </div>
-            <button type="submit" class="btn btn-primary btn-full">Prepare Appointment Request</button>
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-whatsapp btn-full" data-track="form_whatsapp_submit">Send on WhatsApp</button>
+              <button type="button" class="btn btn-outline btn-sm" id="quickEmailBtn" data-track="form_email_fallback">Use Email Instead</button>
+            </div>
             <p class="form-note" id="formFeedback" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -580,11 +776,12 @@
         <a href="#about">About Doctor</a>
         <a href="#treatments">Treatments</a>
         <a href="#chambers">Chambers &amp; Timings</a>
+        <a href="#faq">FAQ</a>
       </div>
 
       <div class="footer-contact">
         <h4>Chamber Booking</h4>
-        <p><a href="tel:+919804183943">+91 98041 83943</a></p>
+        <p><a href="tel:+919804183943" data-track="footer_call">+91 98041 83943</a></p>
         <p><a href="mailto:rinighoshpal2015@gmail.com">rinighoshpal2015@gmail.com</a></p>
         <p class="footer-hours">Mon–Sat: 9:00 AM – 4:00 PM<br/>Missed calls are reverted back.</p>
       </div>
@@ -602,7 +799,7 @@
       <span class="section-eyebrow">Appointment Desk</span>
       <h3 id="modalTitle">Book Your Chamber Visit</h3>
       <p class="modal-desc">
-        Call <a href="tel:+919804183943"><strong>+91 98041 83943</strong></a> (Mon–Sat, 9 AM – 4 PM) for immediate confirmation, or send your details via email below.
+        Call <a href="tel:+919804183943"><strong>+91 98041 83943</strong></a> (Mon–Sat, 9 AM – 4 PM) or send your booking request directly on WhatsApp below.
       </p>
       <form id="modalBookingForm" class="modal-form">
         <div class="form-group">
@@ -622,9 +819,10 @@
           </select>
         </div>
         <div class="modal-actions">
-          <a href="tel:+919804183943" class="btn btn-outline">Call +91 98041 83943</a>
-          <button type="submit" class="btn btn-primary">Send via Email</button>
+          <a href="tel:+919804183943" class="btn btn-outline" data-track="modal_call">Call Clinic</a>
+          <button type="submit" class="btn btn-whatsapp" data-track="modal_whatsapp">Send on WhatsApp</button>
         </div>
+        <button type="button" class="modal-email-link" id="modalEmailBtn" data-track="modal_email_fallback">Prefer email? Send via email app &rarr;</button>
         <p class="form-note" id="modalFeedback" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -632,8 +830,8 @@
 
   <!-- Mobile Sticky Action Bar -->
   <div class="mobile-sticky-bar" aria-label="Quick Actions">
-    <a href="tel:+919804183943" class="mobile-bar-btn call">Call Booking</a>
-    <button type="button" class="mobile-bar-btn book" data-open-booking>Book Visit</button>
+    <a href="tel:+919804183943" class="mobile-bar-btn call" data-track="mobile_bar_call">Call Booking</a>
+    <button type="button" class="mobile-bar-btn book" data-open-booking data-track="mobile_bar_book">Book / WhatsApp</button>
   </div>
 
   <!-- Back to Top -->
